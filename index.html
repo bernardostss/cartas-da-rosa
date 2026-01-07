@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Menu | Cartas da Rosa</title>
+
+  <style>
+    /* Container externo: coloca os figures lado a lado */
+    .foto-menu {
+      
+    position: relative;
+ 
+  width: 100%;
+  overflow: hidden;
+  
+      
+      
+      filter: brightness(90%);
+      /* 100% = normal, <100% = escurece, >100% = mais claro */
+
+      
+
+
+
+    }
+
+    .foto-menu img {
+
+      top: 0;
+      left: 0;
+      /* ou right: 0 para a lateral direita */
+      width: 100%;
+      /* metade da tela, ajuste conforme necessário */
+      height: auto;
+      /* mantém proporção */
+      height: 60vh;
+      /* ocupa toda a altura da tela */
+      object-fit: cover;
+      /* mantém proporção e preenche área */
+      z-index: -10;
+      /* fica atrás do conteúdo */
+      border-radius: 3px;
+
+    }
+
+    .descrição {
+      padding: 32px;
+      text-align: center;
+      font-size: 0.8rem;
+      line-height: 3em;
+      width: 60%;
+      /* width evita que ele ocupe 100% da tela, mantendo espaço nas laterais*/
+      margin: 0 auto;
+      /*margin: 0 auto; centraliza o parágrafo horizontalmente */
+    }
+
+    strong {
+      color: #780000c0;
+    }
+
+    article p {
+      font-size: 15px;
+    }
+
+    .titulo {
+      text-align: center;
+      font-size: 18px;
+      padding: 22px;
+      background-color: #000000;
+      width: 25%;
+      margin: 30px auto;
+      border-radius: 4px;
+      color: rgb(255, 255, 255);
+
+    }
+
+
+
+    .subtitulo {
+      font-size: 12px;
+      padding: 16px;
+      width: 60%;
+      /* width evita que ele ocupe 100% da tela, mantendo espaço nas laterais*/
+      margin: 0 auto;
+      /*margin: 0 auto; centraliza o parágrafo horizontalmente */
+      opacity: 0.9;
+      /*deixou imagem com opacidade*/
+    }
+
+    .container-cards {
+      display: flex;
+      justify-content: center;
+      /* centraliza os cards */
+      gap: 40px;
+      /* espaço entre cada figure */
+      flex-wrap: wrap;
+      /* quebra em múltiplas linhas se necessário */
+      padding: 30px;
+    }
+
+    /* Cada figure: empilha imagem e texto verticalmente */
+    figure {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* centraliza imagem e texto */
+      gap: 10px;
+    }
+
+    /* Tamanho das imagens */
+    figure img {
+      width: 180px;
+      height: auto;
+      border-radius: 10px;
+      /* opcional: cantos arredondados */
+
+    }
+
+    figure a:hover {
+
+      transition: width 0.3s ease;
+      transition-duration: 0.9s;
+      /* tempo da transição ao passar o mouse */
+      box-shadow: 12px rgba(0, 0, 0, 0.849);
+      opacity: 0.7;
+      /*deixou imagem com opacidade*/
+
+    }
+
+    /* Centraliza o texto dentro do figcaption */
+    figcaption {
+      text-align: center;
+    }
+
+    figcaption p {
+      font-size: 16px;
+      opacity: 0.8;
+      /*deixou imagem com opacidade*/
+      padding: 12px;
+
+    }
+
+    .resposta-rapida h1 {
+      text-align: center;
+      margin: 16px;
+    }
+
+    .resposta-rapida p {
+      text-align: center;
+      margin: 16px;
+      font-size: 22px;
+    }
+
+    .resposta-rapida h2 {
+      text-align: center;
+    }
+
+    .perguntas {
+      font-size: 14px;
+      opacity: 0.8;
+      /*deixou imagem com opacidade*/
+
+    }
+
+    .perguntas a {
+      text-decoration: none;
+      color: black;
+    }
+
+    .perguntas a:hover {
+      color: rgba(0, 0, 0, 0.411);
+      transition: width 0.3s ease;
+      transition-duration: 0.2s;
+      /* tempo da transição ao passar o mouse */
+    }
+
+    .fim-menu {
+      text-align: center;
+
+    }
+
+    .title {
+      text-align: center;
+      font-size: 18px;
+      padding: 22px;
+      background-color: #000000;
+      width: 40%;
+      margin: auto;
+
+      border-radius: 4px;
+      color: rgb(255, 255, 255);
+
+
+
+
+    }
+
+
+    #feedbacks {
+      padding: 1rem;
+    }
+
+    #feedbacks img {
+      filter: brightness(55%);
+      /* 100% = normal, <100% = escurece, >100% = mais claro */
+      height: 460px;
+      border-radius: 20px;
+      /* opcional: cantos arredondados */
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+   
+    }
+
+    #consulta {
+      text-align: center;
+      font-size: 10px;
+      padding: 12px;
+      background-color: #000000;
+      width: 19%;
+      margin: 20px auto;
+      border-radius: 9px;
+
+
+
+    }
+
+    #consulta a {
+      color: #ffff;
+    }
+
+    #consulta a:hover {
+      color: #5c0600e1;
+      transition-duration: 0.4s;
+
+      /* tempo da transição ao passar o mouse */
+      background-color: #780000;
+    }
+    
+    .rodape{
+     
+     width: 100%;
+     
+    }
+    
+    .rodape a{
+      color: rgb(0, 0, 0);
+      
+    }
+    
+    .rodape a:hover {
+      color: #780000c0;
+      transition-duration: 0.5s;
+
+      /* tempo da transição ao passar o mouse */
+
+    }
+    .direitos-fim{
+      text-align: center;
+      
+      
+    }
+    
+  
+
+        .icon-redesocial{
+          text-align: center;
+          padding: 16px;        
+        }
+  </style>
+</head>
+
+<body>
+
+  
+  <!--<header class="header">
+  <div class="nav-container">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo">
+    </div>
+
+    <nav class="nav">
+      <a href="#">Início</a>
+      <a href="#">Serviços</a>
+      <a href="#">Sobre</a>
+      <a href="#">Contato</a>
+    </nav>
+  </div>-->
+  
+
+  
+  <header class="header">
+    <section class="header-content">
+
+      <div class="logo">
+      <a href="index.html">
+        <img height="75" src="img/icon.png" alt="logo-cartas-da-rosa">
+      </a>
+      </div>
+      <div>
+        <h1>Cartas da Rosa</h1>
+        <p>@cartasdarosa7</p>
+      </div>
+
+    </section>
+  </header>
+  <nav class="menu">
+
+    <a href="index.html">Menu</a>
+    <a href="#feedbacks">Feedbacks</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="consulta.html">Consulta</a>
+
+
+
+  </nav>
+
+
+  <main>
+    <div class="foto-menu">
+      <img src="img/menu.jpg" alt="foto-menu">
+    </div>
+
+    <div class="descrição">
+      <article>
+        <h2>Olá! Boas vindas ao <strong>Cartas da Rosa</strong>.</h2>
+
+        <p>No <strong>Cartas da Rosa</strong>, cada leitura de tarot é feita com cuidado, atenção e respeito. O objetivo
+          é
+          guiar você em
+          sua jornada pessoal, trazendo clareza, reflexão e novas perspectivas sobre os caminhos da vida.
+
+          Aqui você pode explorar questões de amor, carreira, autoconhecimento e decisões importantes, sempre
+          de forma acolhedora e confiável. Cada consulta é única, pensada para conectar sua intuição com a sabedoria das
+          cartas.
+
+          Descubra o poder do tarot e permita-se uma experiência transformadora. Seja para orientação, reflexão ou
+          autoconhecimento, estamos aqui para iluminar seu caminho com clareza e serenidade.</p>
+      </article>
+    </div>
+
+    <a href="https://api.whatsapp.com/send/?phone=5571996032889">
+      <h1 class="titulo">Escolha entre quatro modalidades de leitura</h1>
+    </a>
+    </div>
+
+    <div class="container-cards">
+
+      <figure>
+        <a href="https://api.whatsapp.com/send/?phone=5571996032889"><img src="img/mesa1.png" alt="Jogo 1"></a>
+        <figcaption>
+          <h1 class="perguntas"><a href="https://api.whatsapp.com/send/?phone=5571996032889">R$12,00</a></h1>
+          <p>Uma pergunta objetiva</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://api.whatsapp.com/send/?phone=5571996032889"><img src="img/img2.png" alt="Jogo 2"></a>
+        <figcaption>
+          <h1 class="perguntas"><a href="https://api.whatsapp.com/send/?phone=5571996032889">R$22,00</a></h1>
+          <p>Duas perguntas objetivas</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://api.whatsapp.com/send/?phone=5571996032889"><img src="img/img3.png" alt="Jogo 3"></a>
+        <figcaption>
+          <h1 class="perguntas"><a href="https://api.whatsapp.com/send/?phone=5571996032889">R$33,00</a></h1>
+          <p>Três perguntas objetivas</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://api.whatsapp.com/send/?phone=5571996032889"><img src="img/img4.png" alt="Jogo 4"></a>
+        <figcaption>
+          <h1 class="perguntas"> <a href="https://api.whatsapp.com/send/?phone=5571996032889">R$55,00</a></h1>
+          <p>Cinco perguntas objetivas</p>
+        </figcaption>
+      </figure>
+    </div>
+    <section class="resposta-rapida">
+      <h1>Resposta rápida no WhatsApp | Atendimento humanizado</h1>
+      <p>Permita que as cartas revelem o que está oculto.</p>
+      <h2>Cada leitura é realizada com atenção, respeito e sigilo</h2>
+    </section>
+
+
+
+    <section id="feedbacks">
+
+      <img height="500" src="img/feedbacks/550868002_17919678492169410_8651216479631306078_n.jpg"
+        alt="feedbacks dos clientes">
+      <img height="500" src="img/feedbacks/552126490_17972060486941526_4253609209263599538_n.jpg"
+        alt="feedback dos clientes">
+      <img height="500" src="img/feedbacks/555433835_17950680165010229_3289915151987188460_n.jpg"
+        alt="feedback dos clientes">
+    </section>
+
+    <nav id="consulta">
+      <a href="https://api.whatsapp.com/send/?phone=5571996032889">
+        <h1>Quero minha resposta agora</h1>
+      </a>
+    </nav>
+    
+    <section class="rodape">
+   
+
+        <nav class="icon-redesocial">
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=59813&format=png&color=000000"
+            alt="logo instagram"></a>
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=ZeQPTbzIF4jw&format=png&color=000000"
+            alt="logo whatsapp"></a>
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=phOKFKYpe00C&format=png&color=000000"
+            alt="logo X"></a>
+
+             <p class="direitos-fim">© 2026 Cartas da Rosa. Todos os direitos reservados.</p>
+        <p class="direitos-fim">Política de Privacidade • Termos de Uso</p>
+      </nav>
+      </section>
+
+  </main>
+<!-- Conecta o JavaScript externo -->
+<script src="script.js"></script>
+</body>
+
+</html>

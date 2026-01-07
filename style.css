@@ -1,0 +1,142 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* =========================
+   VARIÁVEIS GLOBAIS
+========================= */
+:root {
+    --primary-color: #780000;
+    --dark-color: #000;
+    --light-color: #fff;
+
+
+}
+
+html {
+    scroll-behavior: smooth;
+    /*rolagem profissional*/
+}
+
+body {
+    background-color: white;
+    font-family: "Roboto", sans-serif;
+    justify-content: center;
+    padding: 0;
+    filter: brightness(100%);
+    /* 100% = normal, <100% = escurece, >100% = mais claro */
+    height: 800px;
+    max-width: 100%;
+    height: auto;
+    background-repeat: no-repeat, no-repeat;
+    background-position: left center, right center;
+    background-size: cover, cover;
+ padding-top: 0;
+
+}
+
+
+
+
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: 0.2 linear;
+    font-family: "Roboto", sans-serif;
+
+
+    /* =========================
+   RESET E PADRÕES
+========================= */
+
+
+}
+
+
+section {
+    
+    margin: 0 auto;
+    max-width: 50%;
+   z-index: 1rem;
+
+}
+
+
+
+.header {
+    background-color: black;
+    padding: 1px 0;
+    font-size: 8px;
+    color: #ffffff;
+   
+  
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    padding: 0;
+ 
+  
+}
+
+ 
+
+
+.menu {
+    /*correto e profissional para posicionar menu no topo*/
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 85px;
+    
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.2rem;
+
+     
+  
+ 
+
+
+
+
+}
+
+.menu a {
+    margin: 0 15px;
+    color: #ffffff;
+    /* distância do texto */
+    /*efeito estilização underline*/
+    z-index: 100%;
+    
+}
+
+
+.menu a:hover {
+    color: #780000;
+    padding-bottom: 6px;
+    /* distância do texto */
+    /*efeito estilização underline*/
+    border-bottom: 2px solid #780000;
+
+    transition-duration: 0.3s;
+    /* tempo da transição ao passar o mouse */
+
+}
+
+

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <title>Menu | Cartas da Rosa</title>
+
+  <style>
+    
+    body{
+      background-color: #d8d8d8e5;
+    }
+    
+    .menu-consulta {
+      position: relative;
+      height: 60vh;
+      /* ocupa toda a tela */
+      width: 100%;
+      overflow: hidden;
+      position: fixed;
+      /* fixa no fundo da tela */
+      z-index: -1;
+      /* joga para trás */
+
+
+    }
+
+    .menu-consulta img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* mantém proporção */
+      filter: brightness(30%);
+       content: "";
+  position: absolute;
+  inset: 0;
+   background: url("imagem.jpg") center/cover no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.664) 60%, transparent);
+  mask-image: linear-gradient(to bottom, rgb(0, 0, 0) 60%, transparent);
+    }
+
+    /* camada de transição para branco */
+    .menu-consulta::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+
+
+    }
+
+
+
+    main h1 {
+      color: rgba(255, 255, 255, 0.822);
+      text-align: center;
+      font-size: 2rem;
+      padding-top: 5%;
+      line-height: 2em;
+      width: 60%;
+      /* width evita que ele ocupe 100% da tela, mantendo espaço nas laterais*/
+      margin: 0 auto;
+      /*margin: 0 auto; centraliza o parágrafo horizontalmente */
+      text-shadow: 1px 1px 1px;
+    }
+
+    .linha-separadora {
+      border: none;
+      height: 4px;
+      background-color: #ffffff67;
+      margin: 40px 0;
+    }
+
+    main p {
+      color: rgba(226, 226, 226, 0.842);
+      text-shadow: 2px 4px 4px 4px ;
+      text-align: center;
+      font-size: 1.3rem;
+      
+      line-height: 2em;
+      width: 60%;
+      /* width evita que ele ocupe 100% da tela, mantendo espaço nas laterais*/
+      margin: 0 auto;
+      /*margin: 0 auto; centraliza o parágrafo horizontalmente */
+      text-shadow: 1px 0px 1px;
+      
+    }
+
+
+
+    .galeria {
+      display: flex;
+      /* PROPRIEDADE-CHAVE */
+      justify-content: center;
+      /* centraliza lado a lado */
+      gap: 40px;
+      flex-wrap: wrap;
+      /* responsivo */
+      padding: 7%;
+    }
+
+    .item {
+      width: 200px;
+      text-align: center;
+    }
+
+    .item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .descricao-consulta {
+      margin-top: 20px;
+    }
+
+    .descricao-consulta p {
+      margin: 6px 0 0;
+      font-size: 0.95rem;
+    }
+
+
+
+    .item a:hover {
+      transition: width 0.3s ease;
+      transition-duration: 0.9s;
+      /* tempo da transição ao passar o mouse */
+      box-shadow: 12px rgba(0, 0, 0, 0.849);
+      opacity: 0.7;
+      /*deixou imagem com opacidade*/
+    }
+
+    .chamado {
+
+      text-align: center;
+      font-size: 2rem;
+      color: #000000;
+      /* ou a cor que preferir */
+
+    }
+
+    .chamado h2 {
+      padding: 16px;
+    }
+
+    .quero-consulta {
+
+      text-align: center;
+      font-size: 16px;
+      padding: 12px;
+      background-color: #000000;
+      width: 19%;
+      margin: 20px auto;
+      border-radius: 9px;
+      margin-top: 4%;
+
+
+
+    }
+
+    .quero-consulta a {
+      color: #ffff;
+    }
+
+    .quero-consulta a:hover {
+      color: #5c0600e1;
+      transition-duration: 0.4s;
+
+      /* tempo da transição ao passar o mouse */
+      background-color: #780000;
+    }
+   /*rodape  icon-redesocial  direitos-fim--->*/
+
+    .rodape{
+     
+     width: 100%;
+     
+    }
+    
+    .rodape a{
+      color: rgb(0, 0, 0);
+      
+    }
+    
+    .rodape a:hover {
+      color: #780000c0;
+      transition-duration: 0.5s;
+
+      /* tempo da transição ao passar o mouse */
+
+    }
+    .direitos-fim{
+      text-align: center;
+      padding: 0;
+      
+      
+    }
+  
+
+        .icon-redesocial{
+          text-align: center;
+          padding: 16px; 
+           margin-top: 2%;       
+        }
+#rotativo {
+  transition: opacity 0.5s ease-in-out;
+  display: inline-block;
+}
+
+  </style>
+
+</head>
+
+<body>
+
+  <header class="header">
+    <section class="header-content">
+
+      <a href="index.html" class="logo">
+        <img height="75" src="img/icon.png" alt="logo-cartas-da-rosa">
+      </a>
+
+      <div>
+        <h1>Cartas da Rosa</h1>
+        <p>@cartasdarosa7</p>
+      </div>
+
+    </section>
+  </header>
+  <nav class="menu">
+
+    <a href="index.html">Menu</a>
+    <a href="#feedbacks">Feedbacks</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="consulta.html">Consulta</a>
+
+
+
+  </nav>
+
+
+
+
+  <div class="menu-consulta">
+    <img src="img/sun-consulta.jpg" alt="Foto da carta O Sol do tarot de right">
+
+  </div>
+
+
+
+  <main>
+    <h1>Como funciona?</h1>
+    <hr class="linha-separadora">
+    <p>No Cartas da Rosa, o atendimento é realizado de forma simples, direta e totalmente personalizada.
+
+      Em nosso site, você encontrará os métodos disponíveis de leitura de tarot, com descrições claras e valores
+      informados, além de botões de acesso rápido para contato via WhatsApp e Instagram.
+
+      Após escolher a consulta, basta entrar em contato por um dos canais disponíveis.</p>
+
+  </main>
+
+
+  <div class="galeria">
+
+    <div class="item">
+      <a href="#">
+        <img src="img/sacerdotiza.jpg" alt="sacerdotiza tarot">
+      </a>
+      <div class="descricao-consulta">
+        <strong>Escolha a consulta</strong>
+        <p>Escolha dentre os tipos de consulta.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <a href="#">
+        <img src="img/roda.jpg" alt="roda da fortuna - tarot">
+      </a>
+      <div class="descricao-consulta">
+        <strong>Escolha um horário</strong>
+        <p>
+          Nesta etapa, você escolhe a data e o horário da consulta.
+        </p>
+      </div>
+    </div>
+
+    <div class="item">
+      <a href="#">
+        <img src="img/hierofante.jpg" alt="tarot">
+      </a>
+
+      <div class="descricao-consulta">
+        <strong>Seja Atendido!</strong>
+        <p>Agora é só aguardar o horário combinado!</p>
+
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Aqui está o h1 abaixo da galeria -->
+  <div class="chamado">
+    <h1>Faça Sua Consulta de Tarot Online.</h1>
+     <span id="rotativo">Orientações</span> | para as suas decisões.
+     
+  </div>
+
+
+  <!--Aqui está o quero minha consulta agora-->
+  <div class="quero-consulta">
+    <a href="#">
+      <h2>Quero me consultar</h2>
+    </a>                                      
+  </div>
+
+<!--Aqui está o rodapé do site-->
+  <nav class="rodape">
+   
+
+        <nav class="icon-redesocial">
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=59813&format=png&color=000000"
+            alt="logo instagram"></a>
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=ZeQPTbzIF4jw&format=png&color=000000"
+            alt="logo whatsapp"></a>
+        <a href="#"><img height="25" src="https://img.icons8.com/?size=100&id=phOKFKYpe00C&format=png&color=000000"
+            alt="logo X"></a>
+
+             <p class="direitos-fim">© 2026 Cartas da Rosa. Todos os direitos reservados.</p>
+        <p class=" direitos-fim">Política de Privacidade • Termos de Uso</p>
+      </nav>
+    </nav>
+<script src="script.js"></script>
+</body>
+
+</html>
